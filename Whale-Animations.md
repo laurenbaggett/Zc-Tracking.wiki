@@ -19,7 +19,7 @@ These GIFs show examples of common diving behaviors captured in the dataset.
       <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_N_68_track74.gif" width="300">
     </td>
 <td>
-      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_W_03_track339.gif" width="350">
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_W_03_track339.gif" width="300">
     </td>
   </tr>
 </table>
