@@ -30,10 +30,7 @@ These GIFs show examples of multiple _Ziphius cavirostris_ individuals exhibitin
 <table>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_E_63_track278.gif" width="350">
-    </td>
-    <td>
-      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_H_73_track33.gif" width="350">
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_W_05_track853.gif" width="350">
     </td>
 <td>
       <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_H_73_track72.gif" width="350">
@@ -44,13 +41,21 @@ These GIFs show examples of multiple _Ziphius cavirostris_ individuals exhibitin
 <table>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_N_68_track40.gif" width="350">
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_E_63_track278.gif" width="350">
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_W_03_track423.gif" width="350">
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_N_68_track40.gif" width="350">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_H_73_track33.gif" width="350">
     </td>
 <td>
-      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_W_05_track853.gif" width="350">
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_W_03_track423.gif" width="350">
     </td>
   </tr>
 </table>
