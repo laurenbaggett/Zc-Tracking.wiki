@@ -13,13 +13,13 @@ These GIFs show examples of common diving behaviors captured in the dataset.
 <table>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_E_63_track376.gif" width="300">
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_E_63_track376.gif" width="250">
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_N_68_track74.gif" width="300">
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_N_68_track74.gif" width="250">
     </td>
 <td>
-      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_W_03_track339.gif" width="300">
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_W_03_track339.gif" width="250">
     </td>
   </tr>
 </table>
