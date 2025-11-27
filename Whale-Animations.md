@@ -6,3 +6,51 @@ These animations represent data collected at several sites offshore Southern Cal
 
 # _Ziphius cavirostris_ animations
 These animations can be downloaded in the supplemental material of Baggett et al., 2025. Title convention for each GIF is as follows: region (SOCAL), site (W, H, E, or N), timestamps in UTC. Each colored line represents an individually localized whale; dotted lines represent times where we did not localize the whale and simply connect localized segments for visual continuity.
+
+## General Examples
+
+These GIFs show examples of common diving behaviors captured in the dataset.
+<table>
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_E_63_track376.gif" width="350">
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_N_68_track74.gif" width="350">
+    </td>
+<td>
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/general_examples/SOCAL_W_03_track339.gif" width="350">
+    </td>
+  </tr>
+</table>
+
+## Coordinated behaviors
+These GIFs show examples of multiple _Ziphius cavirostris_ individuals exhibiting behaviors which appear coordinated.
+
+<table>
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_E_63_track278.gif" width="350">
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_H_73_track33.gif" width="350">
+    </td>
+<td>
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_H_73_track72.gif" width="350">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_N_68_track40.gif" width="350">
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_W_03_track423.gif" width="350">
+    </td>
+<td>
+      <img src="https://raw.githubusercontent.com/laurenbaggett/Zc-Tracking/main/supplemental_GIFs/coordinated_behaviors/SOCAL_W_05_track853.gif" width="350">
+    </td>
+  </tr>
+</table>
