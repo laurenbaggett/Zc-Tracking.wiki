@@ -1,6 +1,6 @@
 Passive acoustic tracking offers a window into the movements and behavior of deep-diving goose-beaked whales. Using direction-of-arrival (DOA) localization from long-term hydrophone array recordings collected offshore Southern California (2018–2023), Baggett et al., 2025 processed 2,738 three-dimensional dive tracks that reveal how whales move, forage, and coordinate at depth. The animations on this page showcase examples of these tracks, illustrating general examples of common behaviors and instances of dives from multiple whales which appear highly coordinated. These visualizations highlight how passive acoustics can uncover detailed, at-depth behaviors and group dynamics that are otherwise unobserved.
 
-For data, visit this repository (forthcoming) on Dryad: https://doi.org/10.5061/dryad.280gb5n1r
+For data, visit this repository on Dryad: https://doi.org/10.5061/dryad.280gb5n1r
 
 # Site information
 These animations represent data collected at several sites offshore Southern California; see map below.
